@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PROINSPECT User Manual</title>
+    <link rel="icon" href="en/img/Univision.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,700&display=swap">
+    <script>
+      (function () {
+        var supported = ["en", "it"];
+        var stored = null;
+        try { stored = localStorage.getItem("proinspect.lang"); } catch (e) {}
+        var lang = stored;
+        if (!lang) {
+          var nav = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+          for (var i = 0; i < supported.length; i++) {
+            if (nav.indexOf(supported[i]) === 0) { lang = supported[i]; break; }
+          }
+        }
+        if (lang && supported.indexOf(lang) !== -1) {
+          if (location.search.indexOf("choose") === -1) {
+            location.replace(lang + "/index.html");
+          }
+        }
+      })();
+    </script>
+    <style>
+      :root {
+        --bg: #f5f7fa;
+        --card: #ffffff;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --accent: #1976d2;
+        --accent-hover: #125ea8;
+        --border: #e5e7eb;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+      .wrap {
+        min-height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1rem;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+        padding: 2.5rem 2.5rem 2rem;
+        max-width: 480px;
+        width: 100%;
+        text-align: center;
+      }
+      .logo {
+        max-width: 180px;
+        height: auto;
+        margin: 0 auto 1.25rem;
+        display: block;
+      }
+      h1 {
+        margin: 0 0 0.25rem;
+        font-size: 1.5rem;
+        font-weight: 700;
+      }
+      p.subtitle {
+        margin: 0 0 1.75rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      .langs {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .lang {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.85rem 1.25rem;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        background: #fff;
+        color: var(--text);
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 500;
+        transition: all 0.15s ease;
+      }
+      .lang:hover {
+        border-color: var(--accent);
+        background: var(--accent);
+        color: #fff;
+        transform: translateY(-1px);
+      }
+      .lang .flag {
+        font-size: 1.4rem;
+        margin-right: 0.75rem;
+      }
+      .lang .label { flex: 1; text-align: left; }
+      .lang .arrow { opacity: 0.5; }
+      .lang:hover .arrow { opacity: 1; }
+      footer {
+        margin-top: 1.75rem;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <img class="logo" src="en/img/Univision.jpg" alt="Univision">
+        <h1>PROINSPECT User Manual</h1>
+        <p class="subtitle">Select your language / Seleziona la lingua</p>
+        <div class="langs">
+          <a class="lang" href="en/index.html" onclick="try{localStorage.setItem('proinspect.lang','en')}catch(e){}">
+            <span class="flag">&#127468;&#127463;</span>
+            <span class="label">English</span>
+            <span class="arrow">&rarr;</span>
+          </a>
+          <a class="lang" href="it/index.html" onclick="try{localStorage.setItem('proinspect.lang','it')}catch(e){}">
+            <span class="flag">&#127470;&#127481;</span>
+            <span class="label">Italiano</span>
+            <span class="arrow">&rarr;</span>
+          </a>
+        </div>
+        <footer>&copy; Univision S.r.l.</footer>
+      </div>
+    </div>
+  </body>
+</html>
