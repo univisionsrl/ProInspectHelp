@@ -2,1225 +2,1225 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://example.com/index.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/index.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/prove_layout.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/prove_layout.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/welcome.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/welcome.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Activation.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Activation.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_AnomalyDetection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_AnomalyDetection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_ApplicationSetup.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_ApplicationSetup.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_BarCodeReader.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_BarCodeReader.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Batch.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Batch.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Calibrate.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Calibrate.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Channels.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Channels.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_ClassificationTools.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_ClassificationTools.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Communication.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Communication.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_ConfigurationFile.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_ConfigurationFile.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Console.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Console.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_ContextualHelp.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_ContextualHelp.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_DefectClass.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_DefectClass.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_ExportedSettings.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_ExportedSettings.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_GRPC.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_GRPC.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_ImageCollection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_ImageCollection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_InspectionCycle.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_InspectionCycle.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Instruct.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Instruct.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_LocatePart.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_LocatePart.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Navigate.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Navigate.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_OPCUAServer.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_OPCUAServer.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_PartId.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_PartId.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Permission.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Permission.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_PluginConfiguration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_PluginConfiguration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_RPC.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_RPC.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Recipe.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Recipe.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_RecipeConfiguration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_RecipeConfiguration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_RecipeLoadSave.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_RecipeLoadSave.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Registration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Registration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Registry.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Registry.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_RunInspection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_RunInspection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_S3964R.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_S3964R.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Sampling.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Sampling.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Sharing.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Sharing.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Statistic.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Statistic.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_StatisticTools.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_StatisticTools.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_TcpIp.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_TcpIp.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_ToolConfiguration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_ToolConfiguration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Train.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Train.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_User.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_User.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_Verification.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_Verification.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/generic/GEN_VisionControllerVC200.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/generic/GEN_VisionControllerVC200.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Arithmetic.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Arithmetic.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Automatic_Check_Board_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Automatic_Check_Board_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Automatic_Grid_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Automatic_Grid_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Axes_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Axes_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/BarCode.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/BarCode.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Base%20tools.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Base%20tools.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Best.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Best.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Blob.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Blob.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Blob_Inspection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Blob_Inspection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Blob_Measure.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Blob_Measure.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Boolean.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Boolean.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Boundary_Inspect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Boundary_Inspect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/CAD.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/CAD.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Caliper.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Caliper.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Circle_Finder.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Circle_Finder.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Circle_Fit.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Circle_Fit.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Color_Blob_Inspection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Color_Blob_Inspection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Color_Light_Meter.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Color_Light_Meter.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Color_Match.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Color_Match.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Color_TInspect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Color_TInspect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Compute.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Compute.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Compute_XML_Config.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Compute_XML_Config.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Connector.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Connector.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Contour_Inspect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Contour_Inspect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Contour_InspectEx.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Contour_InspectEx.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/CycleIndexs.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/CycleIndexs.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/DMCTCompare.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/DMCTCompare.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/DataMatrix.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/DataMatrix.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Distance_Point_to_Line.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Distance_Point_to_Line.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Distance_Point_to_Point.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Distance_Point_to_Point.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Edge.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Edge.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Edges.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Edges.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Find_Point_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Find_Point_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Finger_Inspect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Finger_Inspect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Fixture.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Fixture.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Flaw_Detection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Flaw_Detection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/General_Grid.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/General_Grid.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Geometry.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Geometry.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Grid_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Grid_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Grid_Calibration_2.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Grid_Calibration_2.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Grids.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Grids.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Group.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Group.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Histogram.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Histogram.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Identification.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Identification.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Image_Unwrap.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Image_Unwrap.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Image_Warp.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Image_Warp.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Lead_Inspection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Lead_Inspection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Light_Meter.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Light_Meter.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Line_Breakage.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Line_Breakage.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Line_Detect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Line_Detect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Line_Finder.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Line_Finder.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Line_Fit.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Line_Fit.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Lines_Intersection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Lines_Intersection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Mathematics.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Mathematics.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Miscellaneous.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Miscellaneous.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Multimodel.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Multimodel.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Multiple_Polar_Caliper.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Multiple_Polar_Caliper.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/OCR.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/OCR.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/OCR_and_OCV.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/OCR_and_OCV.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/OCV.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/OCV.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/PDF417.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/PDF417.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/PatInspect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/PatInspect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/PatMax.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/PatMax.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Pattern_Match.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Pattern_Match.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Point.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Point.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Point_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Point_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Point_Fit.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Point_Fit.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Points_Grid.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Points_Grid.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Polar_Finder.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Polar_Finder.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Polar_Grid.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Polar_Grid.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Polar_Inspection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Polar_Inspection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/QRCode.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/QRCode.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/RSI_Search.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/RSI_Search.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Raw_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Raw_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Rectangle_Finder.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Rectangle_Finder.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Reference_Image.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Reference_Image.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Scrap_Maker.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Scrap_Maker.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Search.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Search.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Sharpness.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Sharpness.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Statistic_Color.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Statistic_Color.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/SuperConnector.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/SuperConnector.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/TInspect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/TInspect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/TOO_AIAnomalyDetection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/TOO_AIAnomalyDetection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Thickness_Inspection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Thickness_Inspection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Thin_Finger_Inspect.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Thin_Finger_Inspect.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/View.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/View.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Vision_Tools.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Vision_Tools.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/XML.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/XML.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/tools/Z_Calibration.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/tools/Z_Calibration.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_AnomalyDetection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_AnomalyDetection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_Batch.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_Batch.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_CalibrationConverter.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_CalibrationConverter.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_CalibrationMeasurement.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_CalibrationMeasurement.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_General.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_General.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_Image.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_Image.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_ImageCollection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_ImageCollection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_ImageHistoryPanel.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_ImageHistoryPanel.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_InspectionResults.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_InspectionResults.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_Message.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_Message.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_PartIdRun.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_PartIdRun.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_ProcessTime.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_ProcessTime.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_Report.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_Report.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_Result.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_Result.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_ResultLog.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_ResultLog.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_SelectorButton.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_SelectorButton.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_SelectorTree.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_SelectorTree.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_StatisticDefectClass.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_StatisticDefectClass.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_StatisticDefectClassDetail.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_StatisticDefectClassDetail.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_StatisticNamedProcess.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_StatisticNamedProcess.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_StatisticNamedStatistic.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_StatisticNamedStatistic.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_StatisticProcess.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_StatisticProcess.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_StatisticReport.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_StatisticReport.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_StatisticStatistic.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_StatisticStatistic.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_UserSettings.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_UserSettings.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_Verification.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_Verification.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/RUN_VerificationOLD.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/RUN_VerificationOLD.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_AIModel.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_AIModel.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_AcquisitionDisplay.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_AcquisitionDisplay.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Alarms.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Alarms.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_ApplicationSetup.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_ApplicationSetup.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Batch.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Batch.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_CPRTVC100.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_CPRTVC100.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_DefectClass.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_DefectClass.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Design.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Design.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Device.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Device.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Draw.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Draw.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_ExportedSettings.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_ExportedSettings.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_General.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_General.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Geometry.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Geometry.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_GroupedViews.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_GroupedViews.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_HistoryDisplay.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_HistoryDisplay.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_HistoryReport.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_HistoryReport.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_ImageCollection.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_ImageCollection.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_ImageHistoryPanel.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_ImageHistoryPanel.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_InspectionResults.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_InspectionResults.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Menu.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Menu.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Path.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Path.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Permission.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Permission.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_PlayImage.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_PlayImage.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_PlaySequence.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_PlaySequence.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_PluginActivation.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_PluginActivation.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Process.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Process.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_RPCClient.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_RPCClient.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_RPCServer.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_RPCServer.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_RTVC100ProcessServerServ.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_RTVC100ProcessServerServ.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_RecipeOptions.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_RecipeOptions.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_RemoteRecipe.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_RemoteRecipe.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_ResultLog.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_ResultLog.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Sampling.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Sampling.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Settings.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Settings.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Statistics.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Statistics.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Statusbar.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Statusbar.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_SystemOptions.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_SystemOptions.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_SystemReady.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_SystemReady.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Toolbar.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Toolbar.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Train.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Train.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_User.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_User.html"/>
     </url>
     <url>
         <loc>https://example.com/topics/userinterface/SET_Window.html</loc>
-        <lastmod>2026-04-21</lastmod>
+        <lastmod>2026-04-23</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="it" href="https://example.com/topics/userinterface/SET_Window.html"/>
     </url>
